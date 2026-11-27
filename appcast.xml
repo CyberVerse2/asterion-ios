@@ -3,6 +3,16 @@
   <channel>
     <title>Asterion</title>
     <item>
+      <title>Asterion 0.15.0</title>
+      <pubDate>Fri, 27 Nov 2026 12:48:23 GMT</pubDate>
+      <sparkle:version>1500</sparkle:version>
+      <sparkle:shortVersionString>0.15.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Cast downloaded and live videos to nearby devices, line up subtitles automatically, and crop baked-in black bars.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Cast streams and downloaded videos to DLNA TVs and players on your local network.&lt;/li&gt;&lt;li&gt;Videos with baked-in black bars crop automatically to fill the frame.&lt;/li&gt;&lt;li&gt;Magic Sync works on built-in, local and offline subtitles, runs automatically for downloaded films and episodes, and offers a quick sync when you jump back twice with subtitles on.&lt;/li&gt;&lt;li&gt;Drawn subtitles sit cleanly above the player controls, and the subtitle menu keeps track of your synced choice and hides captions when set to Off.&lt;/li&gt;&lt;li&gt;Start the next episode with one click from a collapsed download group, pause or resume an entire series, and keep finished downloads unless you turn automatic removal on.&lt;/li&gt;&lt;li&gt;Set a sleep timer for the end of the episode, and pick up playback automatically after reporting a problem.&lt;/li&gt;&lt;li&gt;More movies and series include intro and credits skip segments, and subtitle lookups retry automatically on temporary errors.&lt;/li&gt;&lt;li&gt;Faster launch and smoother scrolling with off-main image decoding and batched background alert updates.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.15.0/Asterion.dmg" length="26456926" type="application/octet-stream" sparkle:edSignature="QXWDoDe8NwW2sjgaBzMyCafnNMh4MiFbMUPRSZxtl3ojItNXhaETDocBvrwndnmdVAbRVcEnWZGAsWVZ5fMYBw==" />
+    </item>
+    <item>
       <title>Asterion 0.14.1</title>
       <pubDate>Thu, 19 Nov 2026 13:51:35 GMT</pubDate>
       <sparkle:version>1401</sparkle:version>
@@ -91,16 +101,6 @@
       <description>&lt;p&gt;Live football plays smoothly in Asterion's own player.&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;A match starts quickly on a light picture and steps up to a sharper one as your connection allows.&lt;/li&gt;&lt;li&gt;Matches play a little behind live, so a hiccup in the broadcast passes without stopping the picture.&lt;/li&gt;&lt;li&gt;Camel Live streams play in Asterion's own player, alongside StreamFree.&lt;/li&gt;&lt;li&gt;If a stream stops working, the match moves on to the next one by itself.&lt;/li&gt;&lt;li&gt;Films and episodes without extra subtitles play in Asterion's own player.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.9.1/Asterion.dmg" length="28894388" type="application/octet-stream" sparkle:edSignature="cb25VZ6VQV/k4TjtBNdyLbYTeWMAEPXF+OVbpdHMfZ11BaFw72cvdU2j1Xi92vd16tNZ5IbPyAtBBQKGo00VBg==" />
-    </item>
-    <item>
-      <title>Asterion 0.9.0</title>
-      <pubDate>Sat, 24 Oct 2026 06:22:04 GMT</pubDate>
-      <sparkle:version>900</sparkle:version>
-      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Search everything, and title pages with the cast, what's next and where each story comes from.&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;Search on Home finds people, characters, stories, films, series, anime, manga, novels and matches, with your own titles first and where you are in them. Name an episode, like "One Piece 1100" or "Breaking Bad s3 e7", and a Play card starts it.&lt;/li&gt;&lt;li&gt;Your reader theme, typeface, text size and line spacing, Listen voice and speed, manga page layout, skip intros, weekly goal and alerts follow your account to every device you sign in on.&lt;/li&gt;&lt;li&gt;The reader's themes are System, Parchment and Night, and System follows your Mac's light or dark appearance.&lt;/li&gt;&lt;li&gt;Settings has the reader's theme and typeface, manga pages, notifications and privacy, with the Literary, Classic and Accessible typefaces.&lt;/li&gt;&lt;li&gt;Film, series and anime pages show wide artwork, the title's logo, a tagline and the age rating.&lt;/li&gt;&lt;li&gt;See the cast and characters with their photos, and open anyone's page to see what else they're known for.&lt;/li&gt;&lt;li&gt;More like this, the rest of a film series and an anime's watch order sit on every page.&lt;/li&gt;&lt;li&gt;Series and anime show when the next episode airs, and each episode shows its air date and length.&lt;/li&gt;&lt;li&gt;An anime based on a manga or novel leads to it with Read the manga or Read the novel, and manga and novel pages lead to their anime.&lt;/li&gt;&lt;li&gt;Anime Discover opens on this season's top shows.&lt;/li&gt;&lt;li&gt;Choose the picture quality in the player, and the version you pick is the one that plays.&lt;/li&gt;&lt;li&gt;A stream's subtitles and More subtitles are in the player's subtitles menu by language, in time with the picture, in your caption style and in Picture in Picture.&lt;/li&gt;&lt;li&gt;Films and episodes start on the first stream that works, and anime episodes start quickly.&lt;/li&gt;&lt;li&gt;A picture shows whole until you fill the window for that title, and Asterion remembers your choice.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.9.0/Asterion.dmg" length="28866514" type="application/octet-stream" sparkle:edSignature="pBC7HLp+AvaYL81QwgN9q5cb2mMuOSJcKkuzwcZQxWfDoIhIEe0OOLi+Ez0PcF0g0Vag7DhjWKUi02L7xR5VBg==" />
     </item>
   </channel>
 </rss>
