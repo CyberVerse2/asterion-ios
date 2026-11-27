@@ -3,6 +3,16 @@
   <channel>
     <title>Asterion</title>
     <item>
+      <title>Asterion 0.15.1</title>
+      <pubDate>Fri, 27 Nov 2026 13:17:08 GMT</pubDate>
+      <sparkle:version>1501</sparkle:version>
+      <sparkle:shortVersionString>0.15.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fixes a crash right after launch on macOS.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Fixed a startup crash triggered when novel chapter counts finished syncing in the background.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.15.1/Asterion.dmg" length="26413485" type="application/octet-stream" sparkle:edSignature="N3xyJ8mNbEg/lD8N2+2Pazy5qUtTcVmQihoa+zhtP5OMUQyLse3Y4fle7zAZ5QN8Ts/55l9oprSi8/zCmAwSBQ==" />
+    </item>
+    <item>
       <title>Asterion 0.15.0</title>
       <pubDate>Fri, 27 Nov 2026 12:48:23 GMT</pubDate>
       <sparkle:version>1500</sparkle:version>
@@ -91,16 +101,6 @@
       <description>&lt;p&gt;Trailers behind every title, and matches that play with sound.&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;On Wi-Fi or a wired connection, film, series and anime pages play their trailer muted behind the artwork, with a button for sound. Play trailers automatically in Settings turns it off.&lt;/li&gt;&lt;li&gt;Film and series pages have a Trailer button beside Play and show how many people watched this week.&lt;/li&gt;&lt;li&gt;Home has New episodes for the series you saved or watched.&lt;/li&gt;&lt;li&gt;A match plays a stream with sound first, and more streams are on hand when one stops.&lt;/li&gt;&lt;li&gt;Football lists every league's matches from yesterday to three days ahead, each with its competition and both clubs' crests, and only streams that are on air.&lt;/li&gt;&lt;li&gt;Scores and live matches stay up to date.&lt;/li&gt;&lt;li&gt;Profile opens Settings for reading, Listen, downloads and streaming.&lt;/li&gt;&lt;li&gt;More subtitles finds subtitles for more episodes.&lt;/li&gt;&lt;li&gt;Update notes show apostrophes, quotes and ampersands as written.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.9.2/Asterion.dmg" length="15139384" type="application/octet-stream" sparkle:edSignature="cU/ZDiXv0oV6k8F/ZthOWdWB+A9Ttm0+dLcxex0kB85JcNJlmHoE+tMaw6K54kuolK9nr9noEE7H1Q55t7gFCQ==" />
-    </item>
-    <item>
-      <title>Asterion 0.9.1</title>
-      <pubDate>Sat, 24 Oct 2026 17:17:34 GMT</pubDate>
-      <sparkle:version>901</sparkle:version>
-      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Live football plays smoothly in Asterion's own player.&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;A match starts quickly on a light picture and steps up to a sharper one as your connection allows.&lt;/li&gt;&lt;li&gt;Matches play a little behind live, so a hiccup in the broadcast passes without stopping the picture.&lt;/li&gt;&lt;li&gt;Camel Live streams play in Asterion's own player, alongside StreamFree.&lt;/li&gt;&lt;li&gt;If a stream stops working, the match moves on to the next one by itself.&lt;/li&gt;&lt;li&gt;Films and episodes without extra subtitles play in Asterion's own player.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.9.1/Asterion.dmg" length="28894388" type="application/octet-stream" sparkle:edSignature="cb25VZ6VQV/k4TjtBNdyLbYTeWMAEPXF+OVbpdHMfZ11BaFw72cvdU2j1Xi92vd16tNZ5IbPyAtBBQKGo00VBg==" />
     </item>
   </channel>
 </rss>
