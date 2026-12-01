@@ -3,6 +3,16 @@
   <channel>
     <title>Asterion</title>
     <item>
+      <title>Asterion 0.20.0</title>
+      <pubDate>Tue, 01 Dec 2026 20:37:35 GMT</pubDate>
+      <sparkle:version>2000</sparkle:version>
+      <sparkle:shortVersionString>0.20.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;A refreshed player and Matchday experience, much faster nearby sharing, and persistent sign-in sessions.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Nearby offline sharing now uses HTTP keep-alive and concurrent transfers, making sends dramatically faster and preventing mid-transfer drops.&lt;/li&gt;&lt;li&gt;Redesigned Mac player transport controls with smoother auto-hide and playback status handling.&lt;/li&gt;&lt;li&gt;Refreshed Home, Discover, and Matchday views with a live spotlight and quick league filters.&lt;/li&gt;&lt;li&gt;Watch and Read buttons start playback or reading directly, novel chapter scrolling resets cleanly on chapter changes, and sign-in sessions persist across launches.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.20.0/Asterion.dmg" length="26731739" type="application/octet-stream" sparkle:edSignature="mU12wErVB/i5nw1teaa8qs81iXlQK1jOEk670s4pzoBW/6yLWRObNPr6ZUf394Wjr2IpepAjO7yllMAfWZHdAg==" />
+    </item>
+    <item>
       <title>Asterion 0.15.1</title>
       <pubDate>Fri, 27 Nov 2026 13:17:08 GMT</pubDate>
       <sparkle:version>1501</sparkle:version>
@@ -91,16 +101,6 @@
       <description>&lt;p&gt;Share downloads with a nearby device, keep an eye on data over a hotspot, and hear narrated chapters from the narrator alone.&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;Send downloads to a nearby device, or receive them, without using any data.&lt;/li&gt;&lt;li&gt;On a hotspot, data saver shows what it saved, the player shows what an hour of video costs, and you can set a daily limit.&lt;/li&gt;&lt;li&gt;Downloads show their speed, what's left and how long it will take. Sort them, and use Free up space to make room.&lt;/li&gt;&lt;li&gt;Download tonight waits for the night to fetch big downloads, and each quality shows its size before you choose.&lt;/li&gt;&lt;li&gt;Downloads carry on after you quit Asterion.&lt;/li&gt;&lt;li&gt;Auto Download follows your account and picks the series you watch on any device. When it clears something you finished, a notice offers Undo, and your own downloads stay for a day after you finish them.&lt;/li&gt;&lt;li&gt;Narrated chapters are read by the narrator alone. When narration can't carry on, Listen pauses where you are and says why.&lt;/li&gt;&lt;li&gt;Lists and title pages open from what Asterion saved when you're offline.&lt;/li&gt;&lt;li&gt;Alerts arrive when new episodes of the series you watch air.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.10.0/Asterion.dmg" length="15793918" type="application/octet-stream" sparkle:edSignature="w0gxu3zlFBC7QmBZgnSo4JJdaksgKn5aM2P+aBxGrAOQazprfVVM9lI5HXiCfGnZXPc/gO5hDBmUXGmxyJnPDg==" />
-    </item>
-    <item>
-      <title>Asterion 0.9.2</title>
-      <pubDate>Tue, 27 Oct 2026 12:55:31 GMT</pubDate>
-      <sparkle:version>902</sparkle:version>
-      <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Trailers behind every title, and matches that play with sound.&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;On Wi-Fi or a wired connection, film, series and anime pages play their trailer muted behind the artwork, with a button for sound. Play trailers automatically in Settings turns it off.&lt;/li&gt;&lt;li&gt;Film and series pages have a Trailer button beside Play and show how many people watched this week.&lt;/li&gt;&lt;li&gt;Home has New episodes for the series you saved or watched.&lt;/li&gt;&lt;li&gt;A match plays a stream with sound first, and more streams are on hand when one stops.&lt;/li&gt;&lt;li&gt;Football lists every league's matches from yesterday to three days ahead, each with its competition and both clubs' crests, and only streams that are on air.&lt;/li&gt;&lt;li&gt;Scores and live matches stay up to date.&lt;/li&gt;&lt;li&gt;Profile opens Settings for reading, Listen, downloads and streaming.&lt;/li&gt;&lt;li&gt;More subtitles finds subtitles for more episodes.&lt;/li&gt;&lt;li&gt;Update notes show apostrophes, quotes and ampersands as written.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.9.2/Asterion.dmg" length="15139384" type="application/octet-stream" sparkle:edSignature="cU/ZDiXv0oV6k8F/ZthOWdWB+A9Ttm0+dLcxex0kB85JcNJlmHoE+tMaw6K54kuolK9nr9noEE7H1Q55t7gFCQ==" />
     </item>
   </channel>
 </rss>
