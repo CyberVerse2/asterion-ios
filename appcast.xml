@@ -3,6 +3,16 @@
   <channel>
     <title>Asterion</title>
     <item>
+      <title>Asterion 1.0.0</title>
+      <pubDate>Wed, 09 Dec 2026 23:34:12 GMT</pubDate>
+      <sparkle:version>10000</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Asterion 1.0.0 introduces Asterion+, referral rewards, refreshed onboarding, and smoother playback and downloads across macOS.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Introducing Asterion+: upgrade for 1080p &amp;amp; 4K playback, unlimited downloads, HD live football, and 24-hour movie requests, with in-app subscription management and payment history.&lt;/li&gt;&lt;li&gt;Invite friends to Asterion and earn free Asterion+ weeks once they start watching or reading.&lt;/li&gt;&lt;li&gt;Refreshed onboarding with notification setup and improved cross-source download quality selection.&lt;/li&gt;&lt;li&gt;Live football stream health reporting improves stream ranking automatically across matches.&lt;/li&gt;&lt;li&gt;Improved sign-in, sync, and version-compatibility handling across the app.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v1.0.0/Asterion.dmg" length="27975968" type="application/octet-stream" sparkle:edSignature="iJDO34TscGHJQPt70C/lTtgux5HFMWHIkymT+z+L4S1+r2xw45IBdneJvv5oAEKsQReNFHP2e81pr0lHk6CPDA==" />
+    </item>
+    <item>
       <title>Asterion 0.20.0</title>
       <pubDate>Tue, 01 Dec 2026 20:37:35 GMT</pubDate>
       <sparkle:version>2000</sparkle:version>
@@ -91,16 +101,6 @@
       <description>&lt;p&gt;Football with favourite teams and league tables, a weekly reading goal, and title pages, search and Library laid out around what you're reading and watching.&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;Follow your favourite teams, open league tables and team pages, and follow a match from its page. Popular competitions come first, and live scores stay current while football is on screen.&lt;/li&gt;&lt;li&gt;Reading time, a weekly goal and a streak keep track of your reading.&lt;/li&gt;&lt;li&gt;The reader bookmarks, downloads and shares a chapter.&lt;/li&gt;&lt;li&gt;Novel pages show every chapter in one list with the title's stats. Manga pages lead with stats and the latest chapters, and chapters open straight away.&lt;/li&gt;&lt;li&gt;Film, series and anime pages share one layout. The player numbers its sources, offers another source when one fails, and downloads from the player.&lt;/li&gt;&lt;li&gt;Your subtitle choice carries across episodes, and downloaded films and episodes keep More subtitles to watch offline.&lt;/li&gt;&lt;li&gt;When you're caught up on an airing show, its page says so.&lt;/li&gt;&lt;li&gt;Search keeps your recent searches, starts on Popular and puts the title you typed first.&lt;/li&gt;&lt;li&gt;Library sorts your titles and shows your progress in each.&lt;/li&gt;&lt;li&gt;Alerts arrive for new chapters and seasons, and notifications group by title.&lt;/li&gt;&lt;li&gt;Getting started asks what you enjoy and shapes Home and Discover around it.&lt;/li&gt;&lt;li&gt;The download picker carries the title's Auto Download switch and Download tonight, and checks your space first. Downloads keeps Sort, Free up space and nearby devices in one row.&lt;/li&gt;&lt;li&gt;Account asks before signing you out, and offers Create account.&lt;/li&gt;&lt;li&gt;Pictures load at the size they're shown, so pages open faster and scroll smoothly.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.11.0/Asterion.dmg" length="16737066" type="application/octet-stream" sparkle:edSignature="oXJBfDKeEu98U1PjBQr4Q9RlOCslmz0U07UqT5YiYNlopAkQ8PhOx++eXOoLQt90+05amglgHjyptJjPp3zHBA==" />
-    </item>
-    <item>
-      <title>Asterion 0.10.0</title>
-      <pubDate>Fri, 30 Oct 2026 00:56:54 GMT</pubDate>
-      <sparkle:version>1000</sparkle:version>
-      <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Share downloads with a nearby device, keep an eye on data over a hotspot, and hear narrated chapters from the narrator alone.&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;Send downloads to a nearby device, or receive them, without using any data.&lt;/li&gt;&lt;li&gt;On a hotspot, data saver shows what it saved, the player shows what an hour of video costs, and you can set a daily limit.&lt;/li&gt;&lt;li&gt;Downloads show their speed, what's left and how long it will take. Sort them, and use Free up space to make room.&lt;/li&gt;&lt;li&gt;Download tonight waits for the night to fetch big downloads, and each quality shows its size before you choose.&lt;/li&gt;&lt;li&gt;Downloads carry on after you quit Asterion.&lt;/li&gt;&lt;li&gt;Auto Download follows your account and picks the series you watch on any device. When it clears something you finished, a notice offers Undo, and your own downloads stay for a day after you finish them.&lt;/li&gt;&lt;li&gt;Narrated chapters are read by the narrator alone. When narration can't carry on, Listen pauses where you are and says why.&lt;/li&gt;&lt;li&gt;Lists and title pages open from what Asterion saved when you're offline.&lt;/li&gt;&lt;li&gt;Alerts arrive when new episodes of the series you watch air.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.10.0/Asterion.dmg" length="15793918" type="application/octet-stream" sparkle:edSignature="w0gxu3zlFBC7QmBZgnSo4JJdaksgKn5aM2P+aBxGrAOQazprfVVM9lI5HXiCfGnZXPc/gO5hDBmUXGmxyJnPDg==" />
     </item>
   </channel>
 </rss>
