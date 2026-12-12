@@ -3,6 +3,16 @@
   <channel>
     <title>Asterion</title>
     <item>
+      <title>Asterion 1.0.2</title>
+      <pubDate>Sat, 12 Dec 2026 18:10:05 GMT</pubDate>
+      <sparkle:version>10002</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Asterion 1.0.2 adds filtering and sorting to Book series, unifies the Downloads hub, and makes playback startup and quality upgrades smoother on macOS.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Filter and sort Book series by genre, mood, year, rating, and order (Most popular, Top rated, Most books, Newest), with series titles and book counts on every card.&lt;/li&gt;&lt;li&gt;Unified Downloads hub and offline title detail screens across movies, series, anime, manga, and books, with a flatter download quality picker.&lt;/li&gt;&lt;li&gt;Added a subtle Switch to 4K/1080p quality cue in the video player and creator code entry during Asterion+ checkout.&lt;/li&gt;&lt;li&gt;Smoother playback startup: avoids AVPlayer double-reloads, keeps background HD handovers active during keyboard and mouse input, and prefers original English audio tracks.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v1.0.2/Asterion.dmg" length="30375514" type="application/octet-stream" sparkle:edSignature="xq0cEA9qsi1vqoqfq00gqb65e+xpgSBYTEnWdm6i8lIFc5fKr87LCx9eWVeV565ApMDrZwFDiZcBrGPctcNwAQ==" />
+    </item>
+    <item>
       <title>Asterion 1.0.1</title>
       <pubDate>Thu, 10 Dec 2026 11:06:52 GMT</pubDate>
       <sparkle:version>10001</sparkle:version>
@@ -91,16 +101,6 @@
       <description>&lt;p&gt;Every section opens on its own browse page, manga series gather every chapter in one place, and you can report a problem wherever you watch or read.&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;Anime, movies &amp;amp; series, manga and novels each open on featured titles and rows from the full catalogue, with a Lists bar of picks.&lt;/li&gt;&lt;li&gt;Movies &amp;amp; series show Studios &amp;amp; services, and anime shows Latest episodes and Airing today.&lt;/li&gt;&lt;li&gt;Home mixes every section, and sections sit in the order you use them most.&lt;/li&gt;&lt;li&gt;A manga series keeps all its chapters together, and search finds every series.&lt;/li&gt;&lt;li&gt;Library is one Continue row above everything you've saved, novels included.&lt;/li&gt;&lt;li&gt;Report a problem from the player or any title page: subtitles, playback, or a wrong title or cover.&lt;/li&gt;&lt;li&gt;Smart Downloads keep the next chapters and episodes ready on the Mac you use each title on, cover novels, and skip titles you only sampled or deleted.&lt;/li&gt;&lt;li&gt;Unread and Unwatched downloads start from where you are, and manga chapters download three at a time.&lt;/li&gt;&lt;li&gt;Match my other devices uses the download choices you made on your other devices. It's off until you turn it on.&lt;/li&gt;&lt;li&gt;A subtitle you chose by language shows that language's full track.&lt;/li&gt;&lt;li&gt;Back returns you to the spot you left.&lt;/li&gt;&lt;li&gt;Downloads, the reader and players keep your place through pauses and retries.&lt;/li&gt;&lt;li&gt;One button signs you in or creates an account.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.12.0/Asterion.dmg" length="17700089" type="application/octet-stream" sparkle:edSignature="5OCBwhMjWFnQPP0zcLbXIOiamjJM/TJRgkcIxjVE7bpvuvFAYaRF/gXLdU2T1mORRf3Ib6DVoG9ObpGsdzdaCw==" />
-    </item>
-    <item>
-      <title>Asterion 0.11.1</title>
-      <pubDate>Sun, 01 Nov 2026 18:20:55 GMT</pubDate>
-      <sparkle:version>1101</sparkle:version>
-      <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Asterion in your menu bar, Dock, widgets and Shortcuts, and a quick sign-in after you update.&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;Sign in again once after updating. Your library, reading progress and watch history are saved to your account and come straight back.&lt;/li&gt;&lt;li&gt;The menu bar shows followed matches, live ones first, what you're reading and watching, and narration controls while a chapter is read aloud. Settings can hide it.&lt;/li&gt;&lt;li&gt;The Dock icon counts new chapters and episodes, and its menu picks up your latest title and lists live matches.&lt;/li&gt;&lt;li&gt;Continue and Football widgets sit on the desktop and in Notification Center.&lt;/li&gt;&lt;li&gt;Shortcuts continue reading or watching, open a title, show followed matches, and play or pause narration. Spotlight finds the titles in your Library.&lt;/li&gt;&lt;li&gt;Films and anime play on AirPlay.&lt;/li&gt;&lt;li&gt;Downloaded episodes and films keep Skip intro and Skip credits offline.&lt;/li&gt;&lt;li&gt;Watched episodes show a small check in the player.&lt;/li&gt;&lt;li&gt;Browse opens on Films &amp;amp; series, then football, anime, manga and novels.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.11.1/Asterion.dmg" length="17132208" type="application/octet-stream" sparkle:edSignature="MpZRDnI4aOs6z0rIBhum1fSTJx0xtvMlMByhX7/7AW3ZsAaUNaO8AI9J6a6UojRcqVADNgHOO5XhEQUV049cDQ==" />
     </item>
   </channel>
 </rss>
