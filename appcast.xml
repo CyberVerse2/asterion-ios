@@ -3,6 +3,17 @@
   <channel>
     <title>Asterion</title>
     <item>
+      <title>Asterion 1.1.0</title>
+      <pubDate>Sat, 26 Dec 2026 08:26:48 GMT</pubDate>
+      <sparkle:version>10100</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description>&lt;p&gt;Asterion 1.1.0 adds Magic Subtitles, PIN-locked Kids' Mode, NHL coverage in Sports, and faster QR code sign-in, alongside smoother HLS playback and smarter downloads.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Added Magic Subtitles and raw HLS subtitle tracks to the player subtitle picker, plus per-title playback speed memory and Sub-by-default for anime.&lt;/li&gt;&lt;li&gt;Added PIN-locked Kids' Mode with quiet profiles, Categories and Studios &amp;amp; Networks shelves, and NHL schedules and standings in Sports.&lt;/li&gt;&lt;li&gt;Migrated sign-in to Better Auth with instant QR code sign-in from your phone, plus Pass Renewal prompts and expanded local currency checkout.&lt;/li&gt;&lt;li&gt;Improved HLS startup, automatic short-lived stream refresh, direct download selection, and reader chapter navigation, while keeping finished manual downloads unless you opt to clear them.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v1.1.0/Asterion.dmg" length="25995494" type="application/octet-stream" sparkle:edSignature="zIG9hk6Ssn9qhLLgxSJhcJdd43IBLzQzwHC5iYad3wwy8vBLBlIrkalIj74V6jecfBlc8MO5bgnjI6CdFg/ACA==" />
+    </item>
+    <item>
       <title>Asterion 1.0.3</title>
       <pubDate>Tue, 15 Dec 2026 23:19:05 GMT</pubDate>
       <sparkle:version>10003</sparkle:version>
@@ -92,16 +103,6 @@
       <description>&lt;p&gt;Collections, Magic Sync for subtitles, a mini player, and Recap for the story so far.&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;Collections gather titles like playlists. Share one as a link, and friends can save it or suggest titles for it.&lt;/li&gt;&lt;li&gt;Magic Sync lines subtitles up with what's being said, and you can move them earlier or later yourself.&lt;/li&gt;&lt;li&gt;Foreign-language titles start with subtitles in your language, and more titles have subtitles.&lt;/li&gt;&lt;li&gt;Playback starts sooner on the sharpest copy, and Auto goes up to 1080p on fast connections.&lt;/li&gt;&lt;li&gt;A resizable mini player keeps films and episodes playing while you browse.&lt;/li&gt;&lt;li&gt;Watch next offers what to see after a film, a season or a series.&lt;/li&gt;&lt;li&gt;Playback picks up again by itself when your connection comes back.&lt;/li&gt;&lt;li&gt;Every source says whether it's sub or dub.&lt;/li&gt;&lt;li&gt;Downloads come in Low, Standard and High, carry on by themselves after a broken connection, and keep the subtitles that fit them.&lt;/li&gt;&lt;li&gt;One search covers everything, with results as you type.&lt;/li&gt;&lt;li&gt;Browse by theme, or click a genre or tag to see similar titles.&lt;/li&gt;&lt;li&gt;Posters show New episodes, New season or New chapters.&lt;/li&gt;&lt;li&gt;Recap sums up the story so far, and Last time reminds you where you were.&lt;/li&gt;&lt;li&gt;Read next suggests what to read after you finish.&lt;/li&gt;&lt;li&gt;Share a novel quote or a manga panel as a card.&lt;/li&gt;&lt;li&gt;Get a notification when something you follow has new chapters or episodes.&lt;/li&gt;&lt;li&gt;Live football plays more steadily and lets you pick the quality.&lt;/li&gt;&lt;li&gt;Title pages have a Watch trailer button, and Add to collection sits under the description.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.14.0/Asterion.dmg" length="23457137" type="application/octet-stream" sparkle:edSignature="vIM++83w7AZmq3OjxXQBDqLXC44KgGbpjy0sh6pEofY1ixzGLAHxG8t7DFf9pGXN8vAtY/fLp84/eVqvTQFtBw==" />
-    </item>
-    <item>
-      <title>Asterion 0.13.0</title>
-      <pubDate>Sat, 07 Nov 2026 20:39:04 GMT</pubDate>
-      <sparkle:version>1300</sparkle:version>
-      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;Account shows what you've read and watched, ready to share, and title pages fit their buttons on one row.&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;Account opens on what you've read and watched: chapters, episodes, movies and matches, and the novels, manga and series you've finished.&lt;/li&gt;&lt;li&gt;See all shows the last 30 days, the last 12 months or all time, with your top titles and everything you've finished.&lt;/li&gt;&lt;li&gt;Share your stats as an image: your counts, a sentence, or your top title.&lt;/li&gt;&lt;li&gt;Reading, Watching, Notifications, Help and About each open on their own page from Account.&lt;/li&gt;&lt;li&gt;Title pages keep their buttons on one row, with short labels like Resume S2 E3, Resume Ch 12 and Read again.&lt;/li&gt;&lt;li&gt;Smart Downloads and "Because you…" rows follow the titles you keep coming back to.&lt;/li&gt;&lt;li&gt;Drag the slider to jump to any page of a manga chapter.&lt;/li&gt;&lt;li&gt;Football shows Popular matches before Upcoming.&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v0.13.0/Asterion.dmg" length="18017516" type="application/octet-stream" sparkle:edSignature="wyxvqRMgasKTOOOrkhvI7ftjXziVAe98gu7BoxfDlhfyQ42H98oskJxqGktbwHufy95prpQRWt0fpW0ucu3+Aw==" />
     </item>
   </channel>
 </rss>
