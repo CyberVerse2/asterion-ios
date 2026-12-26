@@ -8,7 +8,6 @@
       <sparkle:version>10100</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
       <description>&lt;p&gt;Asterion 1.1.0 adds Magic Subtitles, PIN-locked Kids' Mode, NHL coverage in Sports, and faster QR code sign-in, alongside smoother HLS playback and smarter downloads.&lt;/p&gt;
 &lt;ul&gt;&lt;li&gt;Added Magic Subtitles and raw HLS subtitle tracks to the player subtitle picker, plus per-title playback speed memory and Sub-by-default for anime.&lt;/li&gt;&lt;li&gt;Added PIN-locked Kids' Mode with quiet profiles, Categories and Studios &amp;amp; Networks shelves, and NHL schedules and standings in Sports.&lt;/li&gt;&lt;li&gt;Migrated sign-in to Better Auth with instant QR code sign-in from your phone, plus Pass Renewal prompts and expanded local currency checkout.&lt;/li&gt;&lt;li&gt;Improved HLS startup, automatic short-lived stream refresh, direct download selection, and reader chapter navigation, while keeping finished manual downloads unless you opt to clear them.&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/CyberVerse2/asterion-ios/releases/download/v1.1.0/Asterion.dmg" length="25995494" type="application/octet-stream" sparkle:edSignature="zIG9hk6Ssn9qhLLgxSJhcJdd43IBLzQzwHC5iYad3wwy8vBLBlIrkalIj74V6jecfBlc8MO5bgnjI6CdFg/ACA==" />
